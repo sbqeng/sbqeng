@@ -3,8 +3,8 @@
 <h3 align="center">Senior SDET · ML &amp; AI Testing · Test Automation Architect</h3>
 
 <p align="center">
-  I build test automation that teams trust: frameworks from scratch, fast CI pipelines,<br/>
-  and quality strategy for fintech, enterprise and AI/ML products. 11+ years in Quality Engineering.
+  I build test automation that teams do trust: frameworks from scratch, fast CI pipelines,<br/>
+  and quality strategy for fintech and AI/ML enterprise products. 11+ years in Quality Engineering.
 </p>
 
 <p align="center">
