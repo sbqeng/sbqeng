@@ -4,7 +4,7 @@
 
 <p align="center">
   I build test automation that teams do trust: frameworks from scratch, fast CI pipelines,<br/>
-  and quality strategy for fintech and AI/ML enterprise products. 11+ years in Quality Engineering.
+  and quality strategy for fintech and AI/ML enterprise products. 11+ years in Software Quality Engineering.
 </p>
 
 <p align="center">
