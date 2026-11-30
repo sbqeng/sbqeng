@@ -84,7 +84,7 @@ What I bring to a team:
 - 🔁 **1,000+ manual cross-browser tests automated**, reducing manual testing time by **72%**
 - 🇺🇦 Kept delivering across multiple projects while living in Ukraine during the war
 - 🌍 **Recommended by engineers and managers around the world**. [Read the recommendations on LinkedIn](https://www.linkedin.com/in/sviatoslavbordovskyi/details/recommendations/)
-- 📜 **Certified** in management, Selenium, Python, Postman, Robot Framework and web development. [See all certifications](https://www.linkedin.com/in/sviatoslavbordovskyi/details/certifications)
+- 📜 **Certified** in Management, Selenium, Python, Postman, Robot Framework and Web Development. [See all certifications](https://www.linkedin.com/in/sviatoslavbordovskyi/details/certifications)
 
 ## 🛠️ Languages and tools
 
