@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Sviatoslav Bordovskyi <a href="https://sbqeng.github.io/"><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="40"></a></h1>
+<h1 align="center">Greetings, I'm Sviatoslav Bordovskyi <a href="https://sbqeng.github.io/"><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="40"></a></h1>
 
 <h3 align="center">Senior SDET · ML &amp; AI Testing · Test Automation Architect</h3>
 
