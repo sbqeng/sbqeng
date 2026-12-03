@@ -163,7 +163,7 @@ What I bring to a team:
 All my personal projects are open source:
 
 - [UI Selenium Pytest Automation](https://github.com/sbqeng/UI_Selenium_Pytest_Automation): a complete framework with reports, examples and a GitHub Actions workflow
-- [Geolocation program](https://github.com/sbqeng/geolocation_program): finds the latitude and longitude of any city or zip code
+- [Geolocation program](https://github.com/sbqeng/geolocation_program): finds the latitude and longitude of any city or zip code in the world
 - [Personal website](https://sbqeng.github.io): my mission, what I do and how to reach me
 - [Color flipper](https://github.com/sbqeng/Color_flipper): generate the right color for your component in one click
 - [Hangman game](https://github.com/sbqeng/Hangman_game): guess the word before it's too late
