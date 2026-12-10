@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="670" viewBox="0 0 960 670" role="img" aria-label="My tech stack: 37 tools across 6 areas">
+<style>
+  .t{font:700 22px 'Segoe UI',Helvetica,Arial,sans-serif;fill:#24292f}
+  .s{font:400 13px 'Segoe UI',Helvetica,Arial,sans-serif;fill:#57606a}
+  .big{font:800 34px 'Segoe UI',Helvetica,Arial,sans-serif;fill:#24292f}
+  .tool{font:600 12.5px 'Segoe UI',Helvetica,Arial,sans-serif;fill:#24292f}
+  .area{font:700 11.5px 'Segoe UI',Helvetica,Arial,sans-serif;fill:#fff}
+  .seg{opacity:0;animation:pop .5s ease-out forwards}
+  .lab{opacity:0;animation:fade .6s ease-out forwards}
+  .spin{transform-origin:480px 336px;animation:spin 1.4s cubic-bezier(.2,.8,.2,1) both}
+  @keyframes pop{from{opacity:0}to{opacity:1}}
+  @keyframes fade{from{opacity:0}to{opacity:1}}
+  @keyframes spin{from{transform:rotate(-40deg) scale(.85);opacity:0}to{transform:none;opacity:1}}
+  @media (prefers-color-scheme:dark){.t,.big,.tool{fill:#e6edf3}.s{fill:#8b949e}}
+</style>
+<text class="t" x="480" y="34" text-anchor="middle">My tech stack</text>
+<text class="s" x="480" y="56" text-anchor="middle">Tools I use in day-to-day work, grouped by area</text>
+<g class="spin">
+<path class="seg" d="M480.9,186.0 A150,150 0 0 1 607.3,256.6 L558.0,287.3 A92,92 0 0 0 480.6,244.0 Z" fill="#3776AB" style="animation-delay:0.00s"><title>Languages</title></path>
+<path class="seg" d="M481.2,130.0 A206,206 0 0 1 513.6,132.8 L505.4,182.1 A156,156 0 0 0 480.9,180.0 Z" fill="#3776AB" fill-opacity="0.55" style="animation-delay:0.50s"><title>Python</title></path>
+<path class="seg" d="M516.0,133.2 A206,206 0 0 1 547.5,141.4 L531.1,188.6 A156,156 0 0 0 507.3,182.4 Z" fill="#3776AB" fill-opacity="0.90" style="animation-delay:0.53s"><title>TypeScript</title></path>
+<path class="seg" d="M549.8,142.2 A206,206 0 0 1 579.4,155.6 L555.3,199.4 A156,156 0 0 0 532.9,189.2 Z" fill="#3776AB" fill-opacity="0.55" style="animation-delay:0.56s"><title>JavaScript</title></path>
+<path class="seg" d="M581.5,156.8 A206,206 0 0 1 608.4,175.0 L577.3,214.0 A156,156 0 0 0 556.9,200.3 Z" fill="#3776AB" fill-opacity="0.90" style="animation-delay:0.59s"><title>SQL</title></path>
+<path class="seg" d="M610.4,176.5 A206,206 0 0 1 633.8,199.0 L596.5,232.2 A156,156 0 0 0 578.7,215.2 Z" fill="#3776AB" fill-opacity="0.55" style="animation-delay:0.62s"><title>Bash</title></path>
+<path class="seg" d="M635.5,200.8 A206,206 0 0 1 654.8,226.9 L612.3,253.4 A156,156 0 0 0 597.7,233.6 Z" fill="#3776AB" fill-opacity="0.90" style="animation-delay:0.65s"><title>HTML5</title></path>
+<path class="seg" d="M608.2,258.1 A150,150 0 0 1 601.1,424.5 L554.3,390.3 A92,92 0 0 0 558.6,288.2 Z" fill="#2EAD33" style="animation-delay:0.08s"><title>Test automation</title></path>
+<path class="seg" d="M656.1,229.0 A206,206 0 0 1 670.7,258.0 L624.4,277.0 A156,156 0 0 0 613.3,255.0 Z" fill="#2EAD33" fill-opacity="0.55" style="animation-delay:0.68s"><title>Selenium</title></path>
+<path class="seg" d="M671.6,260.3 A206,206 0 0 1 681.1,291.4 L632.3,302.2 A156,156 0 0 0 625.1,278.7 Z" fill="#2EAD33" fill-opacity="0.90" style="animation-delay:0.71s"><title>Playwright</title></path>
+<path class="seg" d="M681.6,293.8 A206,206 0 0 1 685.8,326.0 L635.8,328.4 A156,156 0 0 0 632.7,304.0 Z" fill="#2EAD33" fill-opacity="0.55" style="animation-delay:0.74s"><title>Pytest</title></path>
+<path class="seg" d="M685.9,328.5 A206,206 0 0 1 684.5,360.9 L634.9,354.9 A156,156 0 0 0 635.9,330.3 Z" fill="#2EAD33" fill-opacity="0.90" style="animation-delay:0.77s"><title>Robot Framework</title></path>
+<path class="seg" d="M684.2,363.4 A206,206 0 0 1 677.3,395.1 L629.4,380.8 A156,156 0 0 0 634.6,356.7 Z" fill="#2EAD33" fill-opacity="0.55" style="animation-delay:0.80s"><title>Appium</title></path>
+<path class="seg" d="M676.6,397.5 A206,206 0 0 1 664.5,427.6 L619.7,405.4 A156,156 0 0 0 628.9,382.6 Z" fill="#2EAD33" fill-opacity="0.90" style="animation-delay:0.83s"><title>Allure</title></path>
+<path class="seg" d="M663.4,429.8 A206,206 0 0 1 646.4,457.5 L606.0,428.0 A156,156 0 0 0 618.9,407.1 Z" fill="#2EAD33" fill-opacity="0.55" style="animation-delay:0.86s"><title>pytest-bdd</title></path>
+<path class="seg" d="M600.1,425.9 A150,150 0 0 1 493.6,485.4 L488.4,427.6 A92,92 0 0 0 553.6,391.1 Z" fill="#E8590C" style="animation-delay:0.16s"><title>API &amp; protocols</title></path>
+<path class="seg" d="M644.9,459.5 A206,206 0 0 1 623.4,483.9 L588.6,448.0 A156,156 0 0 0 604.9,429.5 Z" fill="#E8590C" fill-opacity="0.55" style="animation-delay:0.89s"><title>REST API</title></path>
+<path class="seg" d="M621.6,485.6 A206,206 0 0 1 596.4,506.0 L568.1,464.7 A156,156 0 0 0 587.3,449.3 Z" fill="#E8590C" fill-opacity="0.90" style="animation-delay:0.92s"><title>Postman</title></path>
+<path class="seg" d="M594.3,507.4 A206,206 0 0 1 566.0,523.2 L545.1,477.8 A156,156 0 0 0 566.6,465.8 Z" fill="#E8590C" fill-opacity="0.55" style="animation-delay:0.95s"><title>Swagger</title></path>
+<path class="seg" d="M563.7,524.2 A206,206 0 0 1 533.1,535.0 L520.2,486.7 A156,156 0 0 0 543.4,478.5 Z" fill="#E8590C" fill-opacity="0.90" style="animation-delay:0.98s"><title>WebSockets</title></path>
+<path class="seg" d="M530.7,535.7 A206,206 0 0 1 498.7,541.1 L494.2,491.4 A156,156 0 0 0 518.4,487.2 Z" fill="#E8590C" fill-opacity="0.55" style="animation-delay:1.01s"><title>FIX API</title></path>
+<path class="seg" d="M491.8,485.5 A150,150 0 0 1 336.8,380.8 L392.2,363.5 A92,92 0 0 0 487.3,427.7 Z" fill="#1C7ED6" style="animation-delay:0.24s"><title>CI/CD &amp; cloud</title></path>
+<path class="seg" d="M496.2,541.4 A206,206 0 0 1 463.8,541.4 L467.7,491.5 A156,156 0 0 0 492.3,491.5 Z" fill="#1C7ED6" fill-opacity="0.55" style="animation-delay:1.04s"><title>GitHub Actions</title></path>
+<path class="seg" d="M461.3,541.1 A206,206 0 0 1 429.3,535.7 L441.6,487.2 A156,156 0 0 0 465.8,491.4 Z" fill="#1C7ED6" fill-opacity="0.90" style="animation-delay:1.07s"><title>Jenkins</title></path>
+<path class="seg" d="M426.9,535.0 A206,206 0 0 1 396.3,524.2 L416.6,478.5 A156,156 0 0 0 439.8,486.7 Z" fill="#1C7ED6" fill-opacity="0.55" style="animation-delay:1.10s"><title>GitLab CI</title></path>
+<path class="seg" d="M394.0,523.2 A206,206 0 0 1 365.7,507.4 L393.4,465.8 A156,156 0 0 0 414.9,477.8 Z" fill="#1C7ED6" fill-opacity="0.90" style="animation-delay:1.13s"><title>CircleCI</title></path>
+<path class="seg" d="M363.6,506.0 A206,206 0 0 1 338.4,485.6 L372.7,449.3 A156,156 0 0 0 391.9,464.7 Z" fill="#1C7ED6" fill-opacity="0.55" style="animation-delay:1.16s"><title>Azure DevOps</title></path>
+<path class="seg" d="M336.6,483.9 A206,206 0 0 1 315.1,459.5 L355.1,429.5 A156,156 0 0 0 371.4,448.0 Z" fill="#1C7ED6" fill-opacity="0.90" style="animation-delay:1.19s"><title>Docker</title></path>
+<path class="seg" d="M313.6,457.5 A206,206 0 0 1 296.6,429.8 L341.1,407.1 A156,156 0 0 0 354.0,428.0 Z" fill="#1C7ED6" fill-opacity="0.55" style="animation-delay:1.22s"><title>Google Cloud</title></path>
+<path class="seg" d="M295.5,427.6 A206,206 0 0 1 283.4,397.5 L331.1,382.6 A156,156 0 0 0 340.3,405.4 Z" fill="#1C7ED6" fill-opacity="0.90" style="animation-delay:1.25s"><title>BrowserStack</title></path>
+<path class="seg" d="M336.3,379.1 A150,150 0 0 1 333.2,305.3 L390.0,317.2 A92,92 0 0 0 391.9,362.4 Z" fill="#7048E8" style="animation-delay:0.32s"><title>Databases</title></path>
+<path class="seg" d="M282.7,395.1 A206,206 0 0 1 275.8,363.4 L325.4,356.7 A156,156 0 0 0 330.6,380.8 Z" fill="#7048E8" fill-opacity="0.55" style="animation-delay:1.28s"><title>PostgreSQL</title></path>
+<path class="seg" d="M275.5,360.9 A206,206 0 0 1 274.1,328.5 L324.1,330.3 A156,156 0 0 0 325.1,354.9 Z" fill="#7048E8" fill-opacity="0.90" style="animation-delay:1.31s"><title>MySQL</title></path>
+<path class="seg" d="M274.2,326.0 A206,206 0 0 1 278.4,293.8 L327.3,304.0 A156,156 0 0 0 324.2,328.4 Z" fill="#7048E8" fill-opacity="0.55" style="animation-delay:1.34s"><title>MongoDB</title></path>
+<path class="seg" d="M333.6,303.5 A150,150 0 0 1 479.1,186.0 L479.4,244.0 A92,92 0 0 0 390.2,316.1 Z" fill="#D6336C" style="animation-delay:0.40s"><title>AI tooling</title></path>
+<path class="seg" d="M278.9,291.4 A206,206 0 0 1 288.4,260.3 L334.9,278.7 A156,156 0 0 0 327.7,302.2 Z" fill="#D6336C" fill-opacity="0.55" style="animation-delay:1.37s"><title>LangChain</title></path>
+<path class="seg" d="M289.3,258.0 A206,206 0 0 1 303.9,229.0 L346.7,255.0 A156,156 0 0 0 335.6,277.0 Z" fill="#D6336C" fill-opacity="0.90" style="animation-delay:1.40s"><title>DeepEval</title></path>
+<path class="seg" d="M305.2,226.9 A206,206 0 0 1 324.5,200.8 L362.3,233.6 A156,156 0 0 0 347.7,253.4 Z" fill="#D6336C" fill-opacity="0.55" style="animation-delay:1.43s"><title>AI Agents</title></path>
+<path class="seg" d="M326.2,199.0 A206,206 0 0 1 349.6,176.5 L381.3,215.2 A156,156 0 0 0 363.5,232.2 Z" fill="#D6336C" fill-opacity="0.90" style="animation-delay:1.46s"><title>Copilot</title></path>
+<path class="seg" d="M351.6,175.0 A206,206 0 0 1 378.5,156.8 L403.1,200.3 A156,156 0 0 0 382.7,214.0 Z" fill="#D6336C" fill-opacity="0.55" style="animation-delay:1.49s"><title>Cursor</title></path>
+<path class="seg" d="M380.6,155.6 A206,206 0 0 1 410.2,142.2 L427.1,189.2 A156,156 0 0 0 404.7,199.4 Z" fill="#D6336C" fill-opacity="0.90" style="animation-delay:1.52s"><title>Claude</title></path>
+<path class="seg" d="M412.5,141.4 A206,206 0 0 1 444.0,133.2 L452.7,182.4 A156,156 0 0 0 428.9,188.6 Z" fill="#D6336C" fill-opacity="0.55" style="animation-delay:1.55s"><title>promptfoo</title></path>
+<path class="seg" d="M446.4,132.8 A206,206 0 0 1 478.8,130.0 L479.1,180.0 A156,156 0 0 0 454.6,182.1 Z" fill="#D6336C" fill-opacity="0.90" style="animation-delay:1.58s"><title>Tessella</title></path>
+</g>
+<text class="area lab" x="539.0" y="230.4" dy="4.0" text-anchor="middle" transform="rotate(29.2 539.0 230.4)" style="animation-delay:1.10s">Languages</text>
+<text class="tool lab" x="498.1" y="122.8" dy="4" text-anchor="start" transform="rotate(-85.1 498.1 122.8)" style="animation-delay:1.20s">Python</text>
+<text class="tool lab" x="533.9" y="128.9" dy="4" text-anchor="start" transform="rotate(-75.4 533.9 128.9)" style="animation-delay:1.22s">TypeScript</text>
+<text class="tool lab" x="568.1" y="141.0" dy="4" text-anchor="start" transform="rotate(-65.7 568.1 141.0)" style="animation-delay:1.24s">JavaScript</text>
+<text class="tool lab" x="599.8" y="158.7" dy="4" text-anchor="start" transform="rotate(-55.9 599.8 158.7)" style="animation-delay:1.26s">SQL</text>
+<text class="tool lab" x="628.1" y="181.5" dy="4" text-anchor="start" transform="rotate(-46.2 628.1 181.5)" style="animation-delay:1.28s">Bash</text>
+<text class="tool lab" x="652.1" y="208.7" dy="4" text-anchor="start" transform="rotate(-36.5 652.1 208.7)" style="animation-delay:1.30s">HTML5</text>
+<text class="area lab" x="600.9" y="341.1" dy="-2.5" text-anchor="middle" transform="rotate(272.4 600.9 341.1)" style="animation-delay:1.18s">Test</text>
+<text class="area lab" x="600.9" y="341.1" dy="10.5" text-anchor="middle" transform="rotate(272.4 600.9 341.1)" style="animation-delay:1.18s">automation</text>
+<text class="tool lab" x="671.1" y="239.7" dy="4" text-anchor="start" transform="rotate(-26.8 671.1 239.7)" style="animation-delay:1.32s">Selenium</text>
+<text class="tool lab" x="684.6" y="273.3" dy="4" text-anchor="start" transform="rotate(-17.0 684.6 273.3)" style="animation-delay:1.34s">Playwright</text>
+<text class="tool lab" x="692.3" y="308.8" dy="4" text-anchor="start" transform="rotate(-7.3 692.3 308.8)" style="animation-delay:1.36s">Pytest</text>
+<text class="tool lab" x="693.8" y="345.1" dy="4" text-anchor="start" transform="rotate(2.4 693.8 345.1)" style="animation-delay:1.38s">Robot Framework</text>
+<text class="tool lab" x="689.2" y="381.1" dy="4" text-anchor="start" transform="rotate(12.2 689.2 381.1)" style="animation-delay:1.40s">Appium</text>
+<text class="tool lab" x="678.6" y="415.8" dy="4" text-anchor="start" transform="rotate(21.9 678.6 415.8)" style="animation-delay:1.42s">Allure</text>
+<text class="tool lab" x="662.2" y="448.2" dy="4" text-anchor="start" transform="rotate(31.6 662.2 448.2)" style="animation-delay:1.44s">pytest-bdd</text>
+<text class="area lab" x="539.0" y="441.6" dy="-2.5" text-anchor="middle" transform="rotate(330.8 539.0 441.6)" style="animation-delay:1.26s">API</text>
+<text class="area lab" x="539.0" y="441.6" dy="10.5" text-anchor="middle" transform="rotate(330.8 539.0 441.6)" style="animation-delay:1.26s">&amp; protocols</text>
+<text class="tool lab" x="640.6" y="477.4" dy="4" text-anchor="start" transform="rotate(41.4 640.6 477.4)" style="animation-delay:1.46s">REST API</text>
+<text class="tool lab" x="614.4" y="502.5" dy="4" text-anchor="start" transform="rotate(51.1 614.4 502.5)" style="animation-delay:1.48s">Postman</text>
+<text class="tool lab" x="584.4" y="522.8" dy="4" text-anchor="start" transform="rotate(60.8 584.4 522.8)" style="animation-delay:1.50s">Swagger</text>
+<text class="tool lab" x="551.3" y="537.8" dy="4" text-anchor="start" transform="rotate(70.5 551.3 537.8)" style="animation-delay:1.52s">WebSockets</text>
+<text class="tool lab" x="516.2" y="546.9" dy="4" text-anchor="start" transform="rotate(80.3 516.2 546.9)" style="animation-delay:1.54s">FIX API</text>
+<text class="area lab" x="412.2" y="436.2" dy="-2.5" text-anchor="middle" transform="rotate(394.1 412.2 436.2)" style="animation-delay:1.34s">CI/CD</text>
+<text class="area lab" x="412.2" y="436.2" dy="10.5" text-anchor="middle" transform="rotate(394.1 412.2 436.2)" style="animation-delay:1.34s">&amp; cloud</text>
+<text class="tool lab" x="480.0" y="550.0" dy="4" text-anchor="end" transform="rotate(270.0 480.0 550.0)" style="animation-delay:1.56s">GitHub Actions</text>
+<text class="tool lab" x="443.8" y="546.9" dy="4" text-anchor="end" transform="rotate(279.7 443.8 546.9)" style="animation-delay:1.58s">Jenkins</text>
+<text class="tool lab" x="408.7" y="537.8" dy="4" text-anchor="end" transform="rotate(289.5 408.7 537.8)" style="animation-delay:1.60s">GitLab CI</text>
+<text class="tool lab" x="375.6" y="522.8" dy="4" text-anchor="end" transform="rotate(299.2 375.6 522.8)" style="animation-delay:1.62s">CircleCI</text>
+<text class="tool lab" x="345.6" y="502.5" dy="4" text-anchor="end" transform="rotate(308.9 345.6 502.5)" style="animation-delay:1.64s">Azure DevOps</text>
+<text class="tool lab" x="319.4" y="477.4" dy="4" text-anchor="end" transform="rotate(318.6 319.4 477.4)" style="animation-delay:1.66s">Docker</text>
+<text class="tool lab" x="297.8" y="448.2" dy="4" text-anchor="end" transform="rotate(328.4 297.8 448.2)" style="animation-delay:1.68s">Google Cloud</text>
+<text class="tool lab" x="281.4" y="415.8" dy="4" text-anchor="end" transform="rotate(338.1 281.4 415.8)" style="animation-delay:1.70s">BrowserStack</text>
+<text class="area lab" x="359.1" y="341.1" dy="4.0" text-anchor="middle" transform="rotate(447.6 359.1 341.1)" style="animation-delay:1.42s">Databases</text>
+<text class="tool lab" x="270.8" y="381.1" dy="4" text-anchor="end" transform="rotate(347.8 270.8 381.1)" style="animation-delay:1.72s">PostgreSQL</text>
+<text class="tool lab" x="266.2" y="345.1" dy="4" text-anchor="end" transform="rotate(357.6 266.2 345.1)" style="animation-delay:1.74s">MySQL</text>
+<text class="tool lab" x="267.7" y="308.8" dy="4" text-anchor="end" transform="rotate(367.3 267.7 308.8)" style="animation-delay:1.76s">MongoDB</text>
+<text class="area lab" x="404.0" y="241.9" dy="4.0" text-anchor="middle" transform="rotate(321.1 404.0 241.9)" style="animation-delay:1.50s">AI tooling</text>
+<text class="tool lab" x="275.4" y="273.3" dy="4" text-anchor="end" transform="rotate(377.0 275.4 273.3)" style="animation-delay:1.78s">LangChain</text>
+<text class="tool lab" x="288.9" y="239.7" dy="4" text-anchor="end" transform="rotate(386.8 288.9 239.7)" style="animation-delay:1.80s">DeepEval</text>
+<text class="tool lab" x="307.9" y="208.7" dy="4" text-anchor="end" transform="rotate(396.5 307.9 208.7)" style="animation-delay:1.82s">AI Agents</text>
+<text class="tool lab" x="331.9" y="181.5" dy="4" text-anchor="end" transform="rotate(406.2 331.9 181.5)" style="animation-delay:1.84s">Copilot</text>
+<text class="tool lab" x="360.2" y="158.7" dy="4" text-anchor="end" transform="rotate(415.9 360.2 158.7)" style="animation-delay:1.86s">Cursor</text>
+<text class="tool lab" x="391.9" y="141.0" dy="4" text-anchor="end" transform="rotate(425.7 391.9 141.0)" style="animation-delay:1.88s">Claude</text>
+<text class="tool lab" x="426.1" y="128.9" dy="4" text-anchor="end" transform="rotate(435.4 426.1 128.9)" style="animation-delay:1.90s">promptfoo</text>
+<text class="tool lab" x="461.9" y="122.8" dy="4" text-anchor="end" transform="rotate(445.1 461.9 122.8)" style="animation-delay:1.92s">Tessella</text>
+<text class="big lab" x="480" y="340" text-anchor="middle" style="animation-delay:.4s">37</text>
+<text class="s lab" x="480" y="360" text-anchor="middle" style="animation-delay:.5s">tools · 6 areas</text>
+</svg>

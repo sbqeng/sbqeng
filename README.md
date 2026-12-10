@@ -20,6 +20,21 @@
 
 ---
 
+## 🧩 Now building: Tessella
+
+<p align="center">
+  <a href="https://github.com/sbqeng/tessella"><img src="https://raw.githubusercontent.com/sbqeng/tessella/master/docs/media/banner.svg" alt="Tessella. Every failed test is one tile. Tessella shows you the full picture." width="100%"/></a>
+</p>
+
+**[Tessella](https://github.com/sbqeng/tessella)** is my main product right now: I build it and use it in my own day-to-day work. It is a local quality investigator for QA and SDET teams. After every failed CI run it explains why the tests failed, groups hundreds of red tests into the few real problems behind them, drafts evidence-backed Jira tickets and proposes fixes it has already tested. It runs on a local model inside your network, and a person approves everything.
+
+<p align="center">
+  <a href="https://github.com/sbqeng/tessella"><img src="https://img.shields.io/badge/Explore%20Tessella-2f5fd0?style=for-the-badge&logo=github&logoColor=white" alt="Explore Tessella"/></a>
+  <a href="https://github.com/sbqeng/tessella#watch"><img src="https://img.shields.io/badge/Watch%20the%202%C2%BD--min%20demo-c2551b?style=for-the-badge&logo=youtube&logoColor=white" alt="Watch the demo"/></a>
+  <img src="https://img.shields.io/badge/Python%203.12%2B-1f8a83?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.12+"/>
+  <img src="https://img.shields.io/badge/Apache--2.0-d6a21e?style=for-the-badge" alt="Apache-2.0"/>
+</p>
+
 ## 📊 Impact in numbers
 
 <table align="center">
@@ -88,6 +103,10 @@ What I bring to a team:
 
 ## 🛠️ Languages and tools
 
+<p align="center">
+  <img src="./assets/tech-stack.svg" alt="My tech stack: 37 tools across six areas. Languages, test automation, API and protocols, CI/CD and cloud, databases, and AI tooling" width="100%"/>
+</p>
+
 **Languages**<br/>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
@@ -152,16 +171,13 @@ What I bring to a team:
     <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/github_dark/1-repos-per-language.svg"/>
     <img src="./profile-summary-card-output/github/1-repos-per-language.svg" alt="Repos per language" width="49%"/>
   </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/github_dark/2-most-commit-language.svg"/>
-    <img src="./profile-summary-card-output/github/2-most-commit-language.svg" alt="Most committed language" width="49%"/>
-  </picture>
 </p>
 
 ## 🧩 Open source
 
 All my personal projects are open source:
 
+- ⭐ [Tessella](https://github.com/sbqeng/tessella): my main product. A local AI investigator that triages failed tests, drafts Jira tickets and proposes tested fixes
 - [UI Selenium Pytest Automation](https://github.com/sbqeng/UI_Selenium_Pytest_Automation): a complete framework with reports, examples and a GitHub Actions workflow
 - [Geolocation program](https://github.com/sbqeng/geolocation_program): finds the latitude and longitude of any city or zip code in the world
 - [Personal website](https://sbqeng.github.io): my mission, what I do and how to reach me
