@@ -123,10 +123,6 @@ What I bring to a team:
 
 ## 🛠️ Languages and tools
 
-<p align="center">
-  <img src="./assets/tech-stack.svg" alt="My tech stack: 37 tools across six areas. Languages, test automation, API and protocols, CI/CD and cloud, databases, and AI tooling" width="100%"/>
-</p>
-
 **Languages**<br/>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
