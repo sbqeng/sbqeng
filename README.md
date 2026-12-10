@@ -23,16 +23,36 @@
 ## 🧩 Now building: Tessella
 
 <p align="center">
-  <a href="https://github.com/sbqeng/tessella"><img src="https://raw.githubusercontent.com/sbqeng/tessella/master/docs/media/banner.svg" alt="Tessella. Every failed test is one tile. Tessella shows you the full picture." width="100%"/></a>
+  <a href="https://github.com/sbqeng/tessella"><img src="https://raw.githubusercontent.com/sbqeng/tessella/master/docs/media/banner.svg" alt="Tessella. Every failed test is one tile. Tessella shows you the picture." width="100%"/></a>
 </p>
 
-**[Tessella](https://github.com/sbqeng/tessella)** is my main product right now: I build it and use it in my own day-to-day work. It is a local quality investigator for QA and SDET teams. After every failed CI run it explains why the tests failed, groups hundreds of red tests into the few real problems behind them, drafts evidence-backed Jira tickets and proposes fixes it has already tested. It runs on a local model inside your network, and a person approves everything.
+**[Tessella](https://github.com/sbqeng/tessella)** is my main product right now: I build it and use it in my own day-to-day work. It is a local quality investigator for QA and SDET teams.
+
+**Why it exists.** After a large nightly run, someone has to sort every red test by hand: real bug, broken test or flaky? That can take days and push the release back. Tessella does that sorting overnight, so the team starts the morning with a short list of real problems instead of hundreds of failures. In the demo, **357 failed tests became 20 problems**: 3 real bugs drafted for Jira, 15 flaky tests and 2 setup issues.
+
+**How it works**
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="25%">🔍<br/><b>1. Collect</b><br/><sub>Reads Playwright, Allure, pytest-html and JUnit reports, logs, screenshots and the git diff</sub></td>
+    <td align="center" valign="top" width="25%">🧩<br/><b>2. Cluster and re-run</b><br/><sub>Groups failures with the same cause and re-runs each one to separate flaky from real</sub></td>
+    <td align="center" valign="top" width="25%">🧠<br/><b>3. Judge with evidence</b><br/><sub>A local model gives a verdict that cites the evidence, or says "unknown"</sub></td>
+    <td align="center" valign="top" width="25%">✅<br/><b>4. You approve</b><br/><sub>Jira-ready drafts and already-tested fixes; nothing is filed without a person</sub></td>
+  </tr>
+</table>
+
+**What quality teams get**
+
+- 🤖 **Runs by itself** on every failed CI run: a comment on the pull request and a summary in the team's inbox, no prompting
+- 🔒 **Data stays private**: a local model on your own machine or runner, so logs and code never leave your network
+- 🧠 **Remembers decisions**: a failure the team already rejected or filed is not investigated again
+- 🔌 **Fits your stack**: GitHub, GitLab, Azure DevOps, Jenkins and CircleCI; Jira or GitHub issues
+- 💸 **Free and open source**: no tokens, no seats, no per-test fees
 
 <p align="center">
   <a href="https://github.com/sbqeng/tessella"><img src="https://img.shields.io/badge/Explore%20Tessella-2f5fd0?style=for-the-badge&logo=github&logoColor=white" alt="Explore Tessella"/></a>
   <a href="https://github.com/sbqeng/tessella#watch"><img src="https://img.shields.io/badge/Watch%20the%202%C2%BD--min%20demo-c2551b?style=for-the-badge&logo=youtube&logoColor=white" alt="Watch the demo"/></a>
-  <img src="https://img.shields.io/badge/Python%203.12%2B-1f8a83?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.12+"/>
-  <img src="https://img.shields.io/badge/Apache--2.0-d6a21e?style=for-the-badge" alt="Apache-2.0"/>
+  <a href="https://github.com/sbqeng/tessella#the-big-picture"><img src="https://img.shields.io/badge/See%20how%20it%20works-1f8a83?style=for-the-badge" alt="See how it works"/></a>
 </p>
 
 ## 📊 Impact in numbers
