@@ -19,7 +19,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/sbqeng/tessella"><img src="./assets/tessella-ribbon.svg" alt="Now building Tessella: an autonomous AI teammate that turns failed tests into clear answers, ready tickets and proposed fixes. See it." width="100%"/></a>
+  <a href="https://github.com/sbqeng/tessella"><img src="./assets/tessella-ribbon.svg" alt="Now building Tessella: an autonomous AI teammate that turns failed tests into clear answers, ready tickets and proposed fixes. See it."/></a>
 </p>
 
 ---
