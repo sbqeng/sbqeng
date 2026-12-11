@@ -1,6 +1,6 @@
 <h1 align="center">Greetings, I'm Sviatoslav Bordovskyi <a href="https://sbqeng.github.io/"><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="40"></a></h1>
 
-<h3 align="center">Senior SDET · ML &amp; AI Testing · Test Automation Architect</h3>
+<h3 align="center">Senior SDET · ML &amp; AI Testing · Test Automation Architect · Creator of <a href="https://github.com/sbqeng/tessella">Tessella</a></h3>
 
 <p align="center">
   I build test automation that teams do trust: frameworks from scratch, fast CI pipelines,<br/>
@@ -16,6 +16,10 @@
     <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/X-FFFFFF?style=for-the-badge&logo=x&logoColor=black"/>
     <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/>
   </picture></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/sbqeng/tessella"><img src="./assets/tessella-ribbon.svg" alt="Now building Tessella: Tessella turns failed tests into clear answers with ready tickets and proposed fixes. See it." width="100%"/></a>
 </p>
 
 ---
@@ -151,6 +155,10 @@ What I bring to a team:
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/github_dark/1-repos-per-language.svg"/>
     <img src="./profile-summary-card-output/github/1-repos-per-language.svg" alt="Repos per language" width="49%"/>
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/github_dark/2-most-commit-language.svg"/>
+    <img src="./profile-summary-card-output/github/2-most-commit-language.svg" alt="Most committed language" width="49%"/>
   </picture>
 </p>
 

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="92" viewBox="0 0 1040 92" role="img" aria-label="Now building Tessella. Tessella turns failed tests into clear answers with ready tickets and proposed fixes. See it.">
+<style>
+  .bg{fill:#1c2530}
+  .k{font:800 10.5px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;letter-spacing:1.6px;fill:#fb8f44}
+  .n{font:800 21px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#f0f3f6}
+  .d{font:400 15px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#9da7b3}
+  .d b,.hl{font-weight:700;fill:#f0f3f6}
+  .c{font:800 15.5px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#fb8f44}
+  .div{stroke:#3a4654}
+  .arr{animation:nudge 1.6s ease-in-out infinite}
+  @keyframes nudge{0%,100%{transform:translateX(0)}50%{transform:translateX(4px)}}
+  @media (prefers-color-scheme:dark){.bg{fill:#161b22;stroke:#30363d}.div{stroke:#30363d}}
+</style>
+<rect class="bg" x="1" y="1" width="1038" height="90" rx="12"/>
+<rect x="36" y="26" width="12" height="12" fill="#2f5fd0"/><rect x="50" y="26" width="12" height="12" fill="#c2551b"/><rect x="64" y="26" width="12" height="12" fill="#1f8a83"/><rect x="36" y="40" width="12" height="12" fill="#d6a21e"/><rect x="50" y="40" width="12" height="12" fill="#a3242c"/><rect x="64" y="40" width="12" height="12" fill="#2f5fd0"/><rect x="36" y="54" width="12" height="12" fill="#1f8a83"/><rect x="50" y="54" width="12" height="12" fill="#d6a21e"/><rect x="64" y="54" width="12" height="12" fill="#c2551b"/>
+<text class="k" x="96" y="40">NOW BUILDING</text>
+<text class="n" x="96" y="65">Tessella</text>
+<line class="div" x1="222" y1="22" x2="222" y2="70"/>
+<text class="d" x="244" y="51"><tspan class="hl">Tessella turns failed tests into clear answers</tspan> with ready tickets and proposed fixes</text>
+<text class="c" x="946" y="51">See it</text>
+<g class="arr"><text class="c" x="990" y="51">→</text></g>
+</svg>
